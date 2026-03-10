@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Emerald – Where creativity meets innovation. We craft extraordinary digital experiences, brand identities, and content that transforms your vision into reality." />
+  <meta name="keywords" content="Emerald, creative agency, digital design, branding, content, technology" />
+  <title>EMERALD. | Creativity In Our Blood Line</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet" />
+
+  <!-- Remixicons -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-logo">
+      <span class="logo-main">EMERALD.</span>
+      <span class="logo-tag" id="logoTag">STUDIO</span>
+    </div>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="index.html" class="nav-item active" data-section="home">HOME</a>
+      <a href="about.html" class="nav-item" data-section="about">ABOUT</a>
+      <a href="#services" class="nav-item" data-section="services">SERVICE</a>
+      <a href="#portfolio" class="nav-item" data-section="portfolio">PORTFOLIO</a>
+      <a href="#contact" class="nav-item" data-section="contact">CONTACT</a>
+    </nav>
+
+    <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+      <i class="ri-menu-line"></i>
+    </button>
+  </header>
+
+  <!-- Sidebar Menu Overlay -->
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+  <aside class="sidebar-menu" id="sidebarMenu">
+    <button class="sidebar-close" id="sidebarClose"><i class="ri-close-line"></i></button>
+    <div class="sidebar-brand">EMERALD.</div>
+    <nav class="sidebar-nav">
+      <a href="index.html" class="sidebar-link">HOME</a>
+      <a href="about.html" class="sidebar-link">ABOUT</a>
+      <a href="#services" class="sidebar-link">SERVICE</a>
+      <a href="#portfolio" class="sidebar-link">PORTFOLIO</a>
+      <a href="#contact" class="sidebar-link">CONTACT</a>
+    </nav>
+    <div class="sidebar-socials">
+      <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+      <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+    </div>
+  </aside>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero-section" id="home">
+    <div class="hero-bg">
+      <img src="assets/images/hero_bg.png" alt="Abstract creative background" class="hero-bg-img" />
+      <div class="hero-bg-overlay"></div>
+    </div>
+
+    <!-- Floating Orbs -->
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+
+    <!-- Social Sidebar -->
+    <div class="hero-social-sidebar">
+      <span class="social-label">Follow Us</span>
+      <div class="social-line"></div>
+      <a href="#" class="social-text">Instagram</a>
+      <div class="social-divider">|</div>
+      <a href="#" class="social-text">LinkedIn</a>
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <div class="hero-tag">
+        <span class="hero-tag-dot"></span>
+        <span>Where Vision Meets Magic</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line-1">Creativity In</span>
+        <span class="line-2">Our Blood<span class="title-accent"> Line</span></span>
+      </h1>
+      <a href="#contact" class="hero-cta">
+        <span>Let's Create Magic Together</span>
+        <i class="ri-arrow-right-line"></i>
+      </a>
+    </div>
+
+    <!-- Hero Sub Text -->
+    <div class="hero-subtext">
+      <p>Revolutionising Challenges Into Seamless Solutions, Crafted With Purpose &amp; Precision.</p>
+    </div>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+      <div class="scroll-dot"></div>
+    </div>
+  </section>
+
+  <!-- ===================== STATS / CREATIVE CODE ===================== -->
+  <section class="stats-section" id="about">
+    <div class="stats-card">
+      <div class="stats-left">
+        <div class="stats-orb"></div>
+        <h2 class="stats-title">Our Creative<br />Code</h2>
+        <p class="stats-desc">Creativity isn't just what we do, it's who we are. We decode challenges, engineer
+          innovations, and craft future-ready solutions that transform ideas into impact.</p>
+      </div>
+
+      <div class="stats-right">
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="100">0</span><span class="stat-plus">+</span>
+          </div>
+          <div class="stat-label">Brands <span class="accent">Transformed</span></div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="20">0</span><span class="stat-plus">+</span></div>
+          <div class="stat-label">Creative Minds <span class="accent">Fueling Innovation</span></div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="200">0</span><span class="stat-plus">+</span>
+          </div>
+          <div class="stat-label">Projects <span class="accent">Crafted to Perfection</span></div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number"><span class="counter" data-target="50">0</span><span class="stat-plus">+</span></div>
+          <div class="stat-label">Digital Products <span class="accent">Shaping the Future</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SERVICES ===================== -->
+  <section class="services-section" id="services">
+    <div class="services-header">
+      <div class="services-header-left">
+        <p class="section-eyebrow">The Magic We Deliver</p>
+        <h2 class="section-title">Solutions Tailored<br />for You</h2>
+        <a href="#contact" class="explore-link">
+          <span>Explore All Services</span>
+          <i class="ri-arrow-right-line"></i>
+        </a>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card large" id="svc-design">
+          <img src="assets/images/service_design.png" alt="Designing Experiences" />
+          <div class="service-card-overlay">
+            <div class="service-card-dot"></div>
+            <h3>Designing<br />Experiences</h3>
+          </div>
+        </div>
+
+        <div class="service-card" id="svc-content">
+          <img src="assets/images/service_content.png" alt="Creating Content" />
+          <div class="service-card-overlay">
+            <div class="service-card-dot"></div>
+            <h3>Creating<br />Content</h3>
+          </div>
+        </div>
+
+        <div class="service-card" id="svc-brand">
+          <img src="assets/images/service_brand.png" alt="Crafting Brands" />
+          <div class="service-card-overlay">
+            <div class="service-card-dot"></div>
+            <h3>Crafting<br />Brands</h3>
+          </div>
+        </div>
+
+        <div class="service-card" id="svc-tech">
+          <img src="assets/images/service_tech.png" alt="Building Tech" />
+          <div class="service-card-overlay">
+            <div class="service-card-dot"></div>
+            <h3>Building<br />Tech</h3>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PORTFOLIO ===================== -->
+  <section class="portfolio-section" id="portfolio">
+    <div class="portfolio-header">
+      <div class="portfolio-dot-accent"></div>
+      <p class="section-eyebrow center">Our Latest Creations</p>
+      <h2 class="section-title center">Explore Our Portfolio</h2>
+    </div>
+
+    <div class="portfolio-carousel-wrapper">
+      <div class="portfolio-carousel" id="portfolioCarousel">
+        <div class="portfolio-slide">
+          <img src="assets/images/portfolio_1.png" alt="Portfolio - Fashion Editorial" />
+        </div>
+        <div class="portfolio-slide active-slide">
+          <img src="assets/images/portfolio_2.png" alt="Portfolio - Fine Art Fashion" />
+        </div>
+        <div class="portfolio-slide">
+          <img src="assets/images/portfolio_3.png" alt="Portfolio - Men's Fashion" />
+        </div>
+        <div class="portfolio-slide">
+          <img src="assets/images/portfolio_4.png" alt="Portfolio - Brand Photography" />
+        </div>
+      </div>
+    </div>
+
+    <div class="carousel-dots" id="carouselDots">
+      <button class="dot active" data-index="0"></button>
+      <button class="dot" data-index="1"></button>
+      <button class="dot" data-index="2"></button>
+      <button class="dot" data-index="3"></button>
+    </div>
+  </section>
+
+  <!-- ===================== EVENTS / COMMUNITY ===================== -->
+  <section class="events-section">
+    <div class="events-inner">
+      <div class="events-left">
+        <p class="section-eyebrow">Powered By Us</p>
+        <h2 class="events-title">Creators Connect<br /><span class="accent-gold">Delhi Edition</span></h2>
+        <a href="#contact" class="events-cta-btn">Let's Build The Future Together!</a>
+        <div class="events-circles">
+          <div class="event-circle c1"></div>
+          <div class="event-circle c2"></div>
+        </div>
+      </div>
+
+      <div class="events-gallery">
+        <div class="event-photo ep1">
+          <img src="assets/images/team_event.png" alt="Creators event" />
+        </div>
+        <div class="event-photo ep2">
+          <img src="assets/images/team_woman.png" alt="Event speaker" />
+        </div>
+        <div class="event-photo ep3">
+          <img src="assets/images/team_man.png" alt="Event attendee" />
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA Banner below event -->
+    <div class="cta-banner">
+      <h2 class="cta-banner-text">Great Brands Aren't Found, They're Built.<br />Let's Craft, Innovate, And Scale Your
+        Vision Into Reality!</h2>
+    </div>
+  </section>
+
+  <!-- ===================== TEAM ===================== -->
+  <section class="team-section">
+    <div class="team-header">
+      <div class="team-header-left">
+        <p class="section-eyebrow">Creators, Innovators &amp; Game-Changers</p>
+        <h2 class="section-title">Meet Our Rockstars</h2>
+      </div>
+      <div class="team-nav">
+        <button class="team-nav-btn" id="teamPrev" aria-label="Previous"><i class="ri-arrow-left-line"></i></button>
+        <button class="team-nav-btn" id="teamNext" aria-label="Next"><i class="ri-arrow-right-line"></i></button>
+      </div>
+    </div>
+
+    <div class="team-carousel-wrapper">
+      <div class="team-grid" id="teamGrid">
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="assets/images/team_event.png" alt="Aiden Cross" />
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Aiden Cross</h4>
+            <p class="team-role">Founder &amp; CEO</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="assets/images/portfolio_2.png" alt="Zara Mehta" />
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Zara Mehta</h4>
+            <p class="team-role">CMO &amp; Creative Director</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="assets/images/team_man.png" alt="Rayan Verma" />
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Rayan Verma</h4>
+            <p class="team-role">Innovation Catalyst</p>
+          </div>
+        </div>
+        <div class="team-card">
+          <div class="team-img-wrap">
+            <img src="assets/images/team_woman.png" alt="Niti Sharma" />
+            <div class="team-card-overlay"></div>
+          </div>
+          <div class="team-info">
+            <h4 class="team-name">Niti Sharma</h4>
+            <p class="team-role">Head of Strategy</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONIALS MARQUEE ===================== -->
+  <section class="testimonials-section">
+    <div class="testimonials-header">
+      <p class="section-eyebrow center">What They Say</p>
+      <h2 class="section-title center">Voices That Trust Us</h2>
+    </div>
+
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Emerald transformed our brand from a mere concept into a powerful market
+          presence. Their creativity is unmatched."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #c8a84b, #8b6914);">S</div>
+          <div>
+            <div class="author-name">Samira Joshi</div>
+            <div class="author-company">CEO, Luminos Tech</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card featured">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Working with Emerald was revelatory. They don't just execute — they think,
+          innovate, and produce results that blow your expectations."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #4b8ec8, #144b8b);">R</div>
+          <div>
+            <div class="author-name">Rohan Bhatt</div>
+            <div class="author-company">Founder, PixelForge</div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text">"Our digital product went from a sketch to a breathtaking experience. Emerald is
+          the only studio we trust for premium delivery."</p>
+        <div class="testimonial-author">
+          <div class="author-avatar" style="background: linear-gradient(135deg, #c84b7e, #8b1445);">A</div>
+          <div>
+            <div class="author-name">Aanya Kapoor</div>
+            <div class="author-company">Marketing Head, Velox</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== MARQUEE TICKER ===================== -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Designing Experiences</span><span class="marquee-dot">✦</span>
+      <span>Crafting Brands</span><span class="marquee-dot">✦</span>
+      <span>Building Tech</span><span class="marquee-dot">✦</span>
+      <span>Creating Content</span><span class="marquee-dot">✦</span>
+      <span>Transforming Ideas</span><span class="marquee-dot">✦</span>
+      <span>Scaling Visions</span><span class="marquee-dot">✦</span>
+      <span>Designing Experiences</span><span class="marquee-dot">✦</span>
+      <span>Crafting Brands</span><span class="marquee-dot">✦</span>
+      <span>Building Tech</span><span class="marquee-dot">✦</span>
+      <span>Creating Content</span><span class="marquee-dot">✦</span>
+      <span>Transforming Ideas</span><span class="marquee-dot">✦</span>
+      <span>Scaling Visions</span><span class="marquee-dot">✦</span>
+    </div>
+  </div>
+
+  <!-- ===================== FINAL CTA / CONTACT ===================== -->
+  <section class="final-cta-section" id="contact">
+    <div class="final-cta-inner">
+      <p class="section-eyebrow center">Ready To Shine?</p>
+      <h2 class="final-cta-title">Let's Build Something<br /><span class="accent-gold">Extraordinary</span> Together
+      </h2>
+      <p class="final-cta-sub">Whether it's a brand, a product, or a campaign — we're ready to make it shine.</p>
+      <a href="mailto:hello@emerald.studio" class="final-cta-btn" id="ctaBtn">
+        <span>Start Your Journey</span>
+        <i class="ri-arrow-right-up-line"></i>
+      </a>
+    </div>
+
+    <!-- Decorative Elements -->
+    <div class="cta-orb cta-orb-1"></div>
+    <div class="cta-orb cta-orb-2"></div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class=footer>
+    <div class=footer-inner>
+      <div class=footer-brand>
+        <div class=footer-logo>EMERALD.</div>
+        <p class=footer-tagline>Creativity In Our Blood Line</p>
+      </div>
+
+      <div class=footer-links>
+        <h4>Navigate</h4>
+        <a href=index.html>Home</a>
+        <a href=about.html>About</a>
+        <a href=service.html>Services</a>
+        <a href=portfolio.html>Portfolio</a>
+        <a href=contact.html>Contact</a>
+      </div>
+
+      <div class=footer-services>
+        <h4>Services</h4>
+        <a href=service.html>Designing Experiences</a>
+        <a href=service.html>Crafting Brands</a>
+        <a href=service.html>Creating Content</a>
+        <a href=service.html>Building Tech</a>
+      </div>
+
+      <div class=footer-social>
+        <h4>Follow Us</h4>
+        <div class=footer-social-icons>
+          <a href=# aria-label=Instagram><i class=ri-instagram-line></i></a>
+          <a href=# aria-label=LinkedIn><i class=ri-linkedin-line></i></a>
+          <a href=# aria-label=Twitter/X><i class=ri-twitter-x-line></i></a>
+          <a href=# aria-label=YouTube><i class=ri-youtube-line></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class=footer-bottom>
+      <p>&copy; 2026 Emerald Studio. All rights reserved.</p>
+      <p>Crafted with <span class=heart>&hearts;</span> &amp; Creativity</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

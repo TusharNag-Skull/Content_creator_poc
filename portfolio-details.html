@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Graffiti Wall Artwork by Emerald Studio. Explore out detailed creative portfolio project." />
+    <title>Portfolio Details | Emerald Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Remixicons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/service.css" /> <!-- Required for shared footer & CTA styles -->
+    <link rel="stylesheet" href="assets/css/portfolio.css" /> <!-- Required for the shared portfolio CTA styles -->
+    <link rel="stylesheet" href="assets/css/portfolio-details.css" />
+</head>
+
+<body class="portfolio-details-page">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-main">EMERALD.</span>
+            <span class="logo-tag" id="logoTag">STUDIO</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item" data-section="home">HOME</a>
+            <a href="about.html" class="nav-item" data-section="about">ABOUT</a>
+            <a href="service.html" class="nav-item" data-section="services">SERVICE</a>
+            <!-- Keep Portfolio active since this is a subpage of portfolio -->
+            <a href="portfolio.html" class="nav-item active" data-section="portfolio">PORTFOLIO</a>
+            <a href="contact.html" class="nav-item" data-section="contact">CONTACT</a>
+        </nav>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+            <i class="ri-menu-line"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar Menu Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar-menu" id="sidebarMenu">
+        <button class="sidebar-close" id="sidebarClose"><i class="ri-close-line"></i></button>
+        <div class="sidebar-brand">EMERALD.</div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">HOME</a>
+            <a href="about.html" class="sidebar-link">ABOUT</a>
+            <a href="service.html" class="sidebar-link">SERVICE</a>
+            <a href="portfolio.html" class="sidebar-link">PORTFOLIO</a>
+            <a href="contact.html" class="sidebar-link">CONTACT</a>
+        </nav>
+        <div class="sidebar-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+        </div>
+    </aside>
+
+    <!-- ===================== DETAILS HERO ===================== -->
+    <section class="details-hero">
+        <div class="details-hero-content">
+            <h1 class="details-hero-title">Portfolio Details</h1>
+            <div class="details-breadcrumb">
+                <a href="index.html" class="breadcrumb-link">HOME</a>
+                <span class="breadcrumb-sep">|</span>
+                <!-- Corrected breadcrumb contextually for Emerald instead of blindly copying "CONTACT" -->
+                <a href="portfolio.html" class="breadcrumb-link">PORTFOLIO</a>
+            </div>
+            <!-- Indicator orb -->
+            <div class="details-hero-indicator">
+                <div class="indicator-ring">
+                    <div class="indicator-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PROJECT DETAILS SECTION ===================== -->
+    <section class="project-details-section">
+        <div class="project-container">
+
+            <!-- Large Featured Project Image -->
+            <div class="project-featured-image-wrapper">
+                <!-- Using a fallback image approximating the subway/tunnel snapshot -->
+                <div class="featured-image-indicator-dot"></div>
+                <img src="https://images.unsplash.com/photo-1518063319789-7217e6706b04?q=80&w=2000&auto=format&fit=crop"
+                    alt="Graffiti wall artwork featured image" class="project-featured-img">
+            </div>
+
+            <!-- Project Description & Info Grid -->
+            <div class="project-info-layout">
+
+                <!-- Left: Description -->
+                <div class="project-description-side">
+                    <p class="project-category-label">Creative</p>
+                    <h2 class="project-main-title">Graffiti wall artwork</h2>
+
+                    <div class="project-text-content">
+                        <p>Each brand we collaborate with carries a distinct vision and purpose, and our responsibility
+                            is to transform that vision into a compelling brand story. At Emerald Studio, we bring
+                            stories to life through high-impact visuals, thoughtful design, and data-driven marketing
+                            strategies that connect with the right audience. From detailed product shoots and creative
+                            brand identities to high-performing digital campaigns, every project is executed with a
+                            clear focus on business objectives and measurable growth.</p>
+
+                        <p>As a 360 degree creative and marketing agency in Noida, our portfolio reflects a balanced
+                            blend of creativity and performance. We don't believe in visuals that only look good; we
+                            create content and campaigns that deliver results. By combining branding, photography,
+                            videography, website development, and digital marketing under one roof, we ensure
+                            consistency, clarity, and impact across all platforms. This integrated approach allows us to
+                            build brands that are not only visually strong but also strategically positioned for
+                            long-term success.</p>
+                    </div>
+                </div>
+
+                <!-- Right: Metadata Info Box -->
+                <div class="project-metadata-side">
+                    <h3 class="metadata-heading">Project Info –</h3>
+
+                    <div class="metadata-grid">
+                        <div class="metadata-item">
+                            <span class="meta-label">Category:</span>
+                            <span class="meta-value">Artwork</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="meta-label">Location:</span>
+                            <span class="meta-value">India</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="meta-label">Software:</span>
+                            <span class="meta-value">Adobe Illustrator</span>
+                        </div>
+                        <div class="metadata-item">
+                            <span class="meta-label">Dated:</span>
+                            <span class="meta-value">14-Aug-2022</span>
+                        </div>
+                        <div class="metadata-item full-width-meta">
+                            <span class="meta-label">Client:</span>
+                            <span class="meta-value">Rajiv Singhania</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Project Pagination -->
+            <div class="project-pagination">
+                <a href="#" class="pagination-link"><i class="ri-arrow-left-line"></i> Prev Project</a>
+                <span class="pagination-sep">|</span>
+                <a href="#" class="pagination-link">Next Project <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO CTA SECTION (Reused) ===================== -->
+    <section class="portfolio-cta-section">
+        <svg class="cta-bg-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="rgba(255,255,255,0.02)"
+                d="M0,160L48,176C96,192,192,224,288,218.7C384,213,480,171,576,170.7C672,171,768,213,864,240C960,267,1056,277,1152,266.7C1248,256,1344,224,1392,208L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+            </path>
+        </svg>
+        <svg class="cta-bg-wave wave-2" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="none" stroke="rgba(223,188,94,0.1)" stroke-width="1.5"
+                d="M0,192L48,176C96,160,192,128,288,144C384,160,480,224,576,245.3C672,267,768,245,864,213.3C960,181,1056,139,1152,144C1248,149,1344,203,1392,229.3L1440,256">
+            </path>
+        </svg>
+
+        <div class="floating-triangles">
+            <div class="f-tri tri-1"></div>
+            <div class="f-tri tri-2"></div>
+            <div class="f-tri tri-3"></div>
+            <div class="f-tri tri-4"></div>
+        </div>
+
+        <div class="cta-content">
+            <a href="mailto:hello@emerald.studio" class="cta-email">hello@emerald.studio</a>
+        </div>
+    </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class=footer>
+    <div class=footer-inner>
+      <div class=footer-brand>
+        <div class=footer-logo>EMERALD.</div>
+        <p class=footer-tagline>Creativity In Our Blood Line</p>
+      </div>
+
+      <div class=footer-links>
+        <h4>Navigate</h4>
+        <a href=index.html>Home</a>
+        <a href=about.html>About</a>
+        <a href=service.html>Services</a>
+        <a href=portfolio.html>Portfolio</a>
+        <a href=contact.html>Contact</a>
+      </div>
+
+      <div class=footer-services>
+        <h4>Services</h4>
+        <a href=service.html>Designing Experiences</a>
+        <a href=service.html>Crafting Brands</a>
+        <a href=service.html>Creating Content</a>
+        <a href=service.html>Building Tech</a>
+      </div>
+
+      <div class=footer-social>
+        <h4>Follow Us</h4>
+        <div class=footer-social-icons>
+          <a href=# aria-label=Instagram><i class=ri-instagram-line></i></a>
+          <a href=# aria-label=LinkedIn><i class=ri-linkedin-line></i></a>
+          <a href=# aria-label=Twitter/X><i class=ri-twitter-x-line></i></a>
+          <a href=# aria-label=YouTube><i class=ri-youtube-line></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class=footer-bottom>
+      <p>&copy; 2026 Emerald Studio. All rights reserved.</p>
+      <p>Crafted with <span class=heart>&hearts;</span> &amp; Creativity</p>
+    </div>
+  </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        // Inline reuse of newsletter
+        if (typeof handleNewsletter === 'undefined') {
+            window.handleNewsletter = function (e) {
+                e.preventDefault();
+                const input = document.getElementById('detailsNewsletterEmail');
+                if (input && input.value) {
+                    alert('Thank you for subscribing, ' + input.value + '!');
+                    input.value = '';
+                }
+            };
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,337 @@
+/* ==========================================================================
+   CONTACT PAGE EXPERIENCES
+   ========================================================================== */
+
+.contact-page {
+    background-color: #121315;
+    /* slightly lighter dark than pure black */
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   HERO SECTION (Contact)
+   -------------------------------------------------------------------------- */
+.contact-hero {
+    position: relative;
+    width: 100%;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 100% 100%, #1a1a1a 0%, #0f1011 80%);
+    overflow: hidden;
+    padding-top: 100px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.contact-hero::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: -20%;
+    width: 60%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.015);
+    border-radius: 50%;
+    transform: translateY(-50%) rotate(15deg);
+}
+
+.contact-hero-content {
+    text-align: center;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.contact-hero-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.contact-breadcrumb {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-transform: uppercase;
+}
+
+.breadcrumb-link {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.breadcrumb-link:hover {
+    color: #c8a84b;
+}
+
+.breadcrumb-current {
+    color: #ffffff;
+}
+
+.contact-hero-indicator {
+    position: absolute;
+    right: 15%;
+    top: 60%;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #c8a84b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contact-hero-indicator .indicator-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #c8a84b;
+    border-radius: 50%;
+    transform: translate(-10px, 10px);
+}
+
+/* --------------------------------------------------------------------------
+   CONTACT FORM AND INFO SECTION
+   -------------------------------------------------------------------------- */
+.contact-form-section {
+    padding: 100px 5%;
+    background-color: #121315;
+}
+
+.contact-form-inner {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 6rem;
+    align-items: start;
+}
+
+/* Info Side */
+.contact-info-side {
+    padding-top: 1rem;
+}
+
+.contact-info-title {
+    font-family: 'Syne', sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+}
+
+.contact-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 1.2rem;
+}
+
+.contact-detail-item.align-start {
+    align-items: flex-start;
+}
+
+.contact-detail-icon {
+    color: #dfbc5e;
+    /* Exact golden shade */
+    font-size: 1.3rem;
+    margin-top: 2px;
+}
+
+.contact-detail-link,
+.contact-detail-address {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    text-decoration: none;
+    line-height: 1.5;
+    margin: 0;
+    transition: color 0.3s;
+}
+
+.contact-detail-link:hover {
+    color: #dfbc5e;
+}
+
+/* Form Side */
+.emerald-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+    position: relative;
+}
+
+.form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.emerald-form label {
+    font-size: 1rem;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+/* Input Fields */
+.emerald-form input,
+.emerald-form textarea {
+    width: 100%;
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 8px;
+    /* Slightly rounded edges */
+    padding: 14px 18px;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    outline: none;
+}
+
+.emerald-form input:focus,
+.emerald-form textarea:focus {
+    border-color: #dfbc5e;
+    background: rgba(255, 255, 255, 0.02);
+}
+
+/* Specific golden dot decoration */
+.input-with-icon {
+    position: relative;
+}
+
+.input-decor-dot {
+    position: absolute;
+    left: -18px;
+    top: 50px;
+    width: 6px;
+    height: 6px;
+    background-color: #dfbc5e;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(223, 188, 94, 0.3);
+}
+
+.input-decor-dot::before {
+    content: '';
+    position: absolute;
+    top: -5px;
+    left: -5px;
+    right: -5px;
+    bottom: -5px;
+    border: 1px solid rgba(223, 188, 94, 0.4);
+    border-radius: 50%;
+}
+
+.emerald-form textarea {
+    resize: vertical;
+}
+
+/* Submit Button Customization */
+.form-submit-btn {
+    align-self: flex-start;
+    /* Align left */
+    background: #dfbc5e;
+    color: #000000;
+    border: none;
+    padding: 16px 32px;
+    border-radius: 8px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.8rem;
+    margin-top: 1rem;
+    transition: all 0.3s cubic-bezier(0.165, 0.84, 0.44, 1);
+}
+
+.form-submit-btn i {
+    font-size: 1.2rem;
+    transition: transform 0.3s ease;
+}
+
+.form-submit-btn:hover {
+    background: #ebd283;
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(223, 188, 94, 0.2);
+}
+
+.form-submit-btn:hover i {
+    transform: translateX(4px);
+}
+
+/* --------------------------------------------------------------------------
+   MAP SECTION
+   -------------------------------------------------------------------------- */
+.contact-map-section {
+    width: 100%;
+    line-height: 0;
+    background: #000;
+}
+
+.map-container iframe {
+    width: 100%;
+    filter: invert(90%) hue-rotate(180deg) contrast(1.1) opacity(0.85);
+    /* Dark map fallback simulation */
+    pointer-events: none;
+    /* Disable interaction per typical decorative maps, remove if interactive is desired */
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE DESIGN
+   -------------------------------------------------------------------------- */
+@media(max-width: 1024px) {
+    .contact-form-inner {
+        grid-template-columns: 1fr;
+        gap: 4rem;
+    }
+
+    .contact-info-title {
+        font-size: 3rem;
+    }
+}
+
+@media(max-width: 768px) {
+    .contact-hero-title {
+        font-size: 2.2rem;
+    }
+
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .input-decor-dot {
+        display: none;
+        /* Hide on small screens where alignment might break */
+    }
+
+    .contact-info-title {
+        font-size: 2.5rem;
+    }
+}

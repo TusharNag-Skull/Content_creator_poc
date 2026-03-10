@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="About Emerald Studio – A creative agency redefining innovation. Meet our team, our story, and the passion that drives us." />
+    <title>About Us | Emerald Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Remixicons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
+</head>
+
+<body class="about-page">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-main">EMERALD.</span>
+            <span class="logo-tag" id="logoTag">STUDIO</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item" data-section="home">HOME</a>
+            <a href="about.html" class="nav-item active" data-section="about">ABOUT</a>
+            <a href="service.html" class="nav-item" data-section="services">SERVICE</a>
+            <a href="portfolio.html" class="nav-item" data-section="portfolio">PORTFOLIO</a>
+            <a href="contact.html" class="nav-item" data-section="contact">CONTACT</a>
+        </nav>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+            <i class="ri-menu-line"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar Menu Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar-menu" id="sidebarMenu">
+        <button class="sidebar-close" id="sidebarClose"><i class="ri-close-line"></i></button>
+        <div class="sidebar-brand">EMERALD.</div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">HOME</a>
+            <a href="about.html" class="sidebar-link">ABOUT</a>
+            <a href="service.html" class="sidebar-link">SERVICE</a>
+            <a href="portfolio.html" class="sidebar-link">PORTFOLIO</a>
+            <a href="contact.html" class="sidebar-link">CONTACT</a>
+        </nav>
+        <div class="sidebar-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+        </div>
+    </aside>
+
+    <!-- ===================== ABOUT HERO ===================== -->
+    <section class="about-hero">
+        <div class="about-hero-bg">
+            <img src="assets/images/about_hero_bg.png" alt="About Emerald" class="about-hero-img" />
+            <div class="about-hero-overlay"></div>
+        </div>
+
+        <!-- Floating orb -->
+        <div class="about-hero-orb">
+            <div class="orb-inner"></div>
+        </div>
+
+        <div class="about-hero-content">
+            <h1 class="about-hero-title">About Us</h1>
+            <div class="about-breadcrumb">
+                <a href="index.html" class="breadcrumb-link">HOME</a>
+                <span class="breadcrumb-sep">|</span>
+                <span class="breadcrumb-current">ABOUT US</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== REDEFINING CREATIVITY ===================== -->
+    <section class="about-intro-section">
+        <div class="about-intro-inner">
+
+            <!-- Left: text -->
+            <div class="about-intro-text">
+                <p class="section-eyebrow">Inside Our Creative Universe</p>
+                <h2 class="about-intro-title">Redefining Creativity<br />&amp; Innovation</h2>
+                <p class="about-intro-desc">Every brand has a story, let's make yours unforgettable.. We don't just
+                    create; we innovate, disrupt, and elevate. From bold branding to cutting-edge tech, dynamic content
+                    to digital dominance, we craft solutions that fuel growth. Let's build something extraordinary
+                    together.</p>
+                <div class="about-intro-line"></div>
+            </div>
+
+            <!-- Right: B&W photo grid -->
+            <div class="about-intro-photos">
+                <div class="intro-photo intro-photo-top">
+                    <img src="assets/images/about_team_meeting.png" alt="Team collaboration session" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom two photos spanning full width -->
+        <div class="about-intro-bottom">
+            <div class="intro-photo-wide">
+                <img src="assets/images/about_team_group.png" alt="Emerald team photo" />
+            </div>
+            <div class="intro-photo-wide">
+                <img src="assets/images/about_office_work.png" alt="Emerald team at work" />
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== OUR CREATIVE CODE (STATS) ===================== -->
+    <section class="about-stats-section">
+        <div class="about-stats-card">
+            <div class="about-stats-left">
+                <h2 class="about-stats-title">Our Creative<br />Code</h2>
+                <p class="about-stats-desc">Creativity isn't just what we do, it's who we are. We decode challenges,
+                    engineer innovations, and craft future-ready solutions that transform ideas into impact.</p>
+            </div>
+            <div class="about-stats-right">
+                <div class="about-stat">
+                    <div class="about-stat-num"><span class="counter" data-target="100">0</span><span
+                            class="stat-plus-gold">+</span></div>
+                    <div class="about-stat-label">Brands Transformed</div>
+                </div>
+                <div class="about-stat">
+                    <div class="about-stat-num"><span class="counter" data-target="20">0</span><span
+                            class="stat-plus-gold">+</span></div>
+                    <div class="about-stat-label">Creative Minds <span class="text-gold">Fueling Innovation</span></div>
+                </div>
+                <div class="about-stat">
+                    <div class="about-stat-num"><span class="counter" data-target="200">0</span><span
+                            class="stat-plus-gold">+</span></div>
+                    <div class="about-stat-label">Projects <span class="text-gold">Crafted to Perfection</span></div>
+                </div>
+                <div class="about-stat">
+                    <div class="about-stat-num"><span class="counter" data-target="50">0</span><span
+                            class="stat-plus-gold">+</span></div>
+                    <div class="about-stat-label">Digital Products <span class="text-gold">Shaping the Future</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== INNOVATORS SECTION ===================== -->
+    <section class="innovators-section">
+        <div class="innovators-inner">
+
+            <!-- Left: Photo with golden accent box -->
+            <div class="innovator-photo-wrap">
+                <div class="innovator-gold-box"></div>
+                <div class="innovator-img-frame">
+                    <img src="assets/images/about_innovator.png" alt="Emerald - Innovator at heart" />
+                </div>
+            </div>
+
+            <!-- Right: Text -->
+            <div class="innovator-text">
+                <div class="innovator-orb">
+                    <div class="orb-dot"></div>
+                </div>
+                <p class="section-eyebrow">The Power Behind Your Growth</p>
+                <h2 class="innovator-title">Innovators at Heart,<br />Problem-Solvers in Action</h2>
+                <p class="innovator-desc">At Emerald, your vision fuels our innovation. We don't just solve problems,
+                    we ignite possibilities. With a 360° approach across branding, tech, media, and design, we craft
+                    solutions that nitroboost your growth.</p>
+                <p class="innovator-desc">Whether it's building cutting-edge digital experiences, creating high-impact
+                    content, or designing game-changing strategies, we ensure every step is bold, data-driven, and built
+                    for your success. Let's disrupt, innovate, and take your brand to the next level together.</p>
+                <div class="innovator-line"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== MEET OUR ROCKSTARS ===================== -->
+    <section class="about-team-section">
+        <div class="about-team-header">
+            <div class="about-team-header-left">
+                <p class="section-eyebrow">Creators, Innovators &amp; Game-Changers</p>
+                <h2 class="section-title">Meet Our Rockstars</h2>
+            </div>
+            <div class="about-team-nav">
+                <button class="team-nav-btn" id="aboutTeamPrev" aria-label="Previous"><i
+                        class="ri-arrow-left-line"></i></button>
+                <button class="team-nav-btn" id="aboutTeamNext" aria-label="Next"><i
+                        class="ri-arrow-right-line"></i></button>
+            </div>
+            <!-- Floating orb -->
+            <div class="team-float-orb">
+                <div class="orb-inner-sm"></div>
+            </div>
+        </div>
+
+        <div class="about-team-carousel-wrapper">
+            <div class="about-team-grid" id="aboutTeamGrid">
+
+                <div class="team-card">
+                    <div class="team-img-wrap">
+                        <img src="assets/images/team_event.png" alt="Aiden Cross" />
+                        <div class="team-card-overlay"></div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Aiden Cross</h4>
+                        <p class="team-role">Founder</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img-wrap">
+                        <img src="assets/images/about_team_meeting.png" alt="Kartik Shah" />
+                        <div class="team-card-overlay"></div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Kartik Shah</h4>
+                        <p class="team-role">CMO &amp; Director</p>
+                    </div>
+                </div>
+
+                <div class="team-card">
+                    <div class="team-img-wrap">
+                        <img src="assets/images/team_man.png" alt="Rayan Verma" />
+                        <div class="team-card-overlay"></div>
+                    </div>
+                    <div class="team-info">
+                        <h4 class="team-name">Rayan Verma</h4>
+                        <p class="team-role">Innovation Catalyst</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA BANNER ===================== -->
+    <section class="about-cta-section">
+        <div class="about-cta-card">
+            <!-- Floating triangles -->
+            <div class="cta-tri cta-tri-1"></div>
+            <div class="cta-tri cta-tri-2"></div>
+            <div class="cta-tri cta-tri-3"></div>
+
+            <!-- Swoosh line -->
+            <svg class="cta-line-svg" viewBox="0 0 900 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M0 150 Q 240 0 440 100 Q 600 180 900 60" stroke="rgba(200,168,75,0.12)" stroke-width="2"
+                    fill="none" />
+            </svg>
+
+            <div class="about-cta-content">
+                <h2 class="about-cta-title">Let's Build The<br />Next Big Thing Together!</h2>
+                <a href="contact.html" class="about-cta-link">
+                    <span>Your Next Big Move Starts Here!</span>
+                    <i class="ri-arrow-right-line"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class=footer>
+    <div class=footer-inner>
+      <div class=footer-brand>
+        <div class=footer-logo>EMERALD.</div>
+        <p class=footer-tagline>Creativity In Our Blood Line</p>
+      </div>
+
+      <div class=footer-links>
+        <h4>Navigate</h4>
+        <a href=index.html>Home</a>
+        <a href=about.html>About</a>
+        <a href=service.html>Services</a>
+        <a href=portfolio.html>Portfolio</a>
+        <a href=contact.html>Contact</a>
+      </div>
+
+      <div class=footer-services>
+        <h4>Services</h4>
+        <a href=service.html>Designing Experiences</a>
+        <a href=service.html>Crafting Brands</a>
+        <a href=service.html>Creating Content</a>
+        <a href=service.html>Building Tech</a>
+      </div>
+
+      <div class=footer-social>
+        <h4>Follow Us</h4>
+        <div class=footer-social-icons>
+          <a href=# aria-label=Instagram><i class=ri-instagram-line></i></a>
+          <a href=# aria-label=LinkedIn><i class=ri-linkedin-line></i></a>
+          <a href=# aria-label=Twitter/X><i class=ri-twitter-x-line></i></a>
+          <a href=# aria-label=YouTube><i class=ri-youtube-line></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class=footer-bottom>
+      <p>&copy; 2026 Emerald Studio. All rights reserved.</p>
+      <p>Crafted with <span class=heart>&hearts;</span> &amp; Creativity</p>
+    </div>
+  </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/about.js"></script>
+</body>
+
+</html>

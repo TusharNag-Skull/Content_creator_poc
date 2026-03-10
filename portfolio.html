@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Explore the Emerald Studio Creative Portfolio – Discover our latest creations in Crafting Brands, Designing Experiences, and Building Tech." />
+    <title>Portfolio | Emerald Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Remixicons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/service.css" /> <!-- Required for the shared footer styling -->
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
+</head>
+
+<body class="portfolio-page">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-main">EMERALD.</span>
+            <span class="logo-tag" id="logoTag">STUDIO</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item" data-section="home">HOME</a>
+            <a href="about.html" class="nav-item" data-section="about">ABOUT</a>
+            <a href="service.html" class="nav-item" data-section="services">SERVICE</a>
+            <a href="portfolio.html" class="nav-item active" data-section="portfolio">PORTFOLIO</a>
+            <a href="contact.html" class="nav-item" data-section="contact">CONTACT</a>
+        </nav>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+            <i class="ri-menu-line"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar Menu Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar-menu" id="sidebarMenu">
+        <button class="sidebar-close" id="sidebarClose"><i class="ri-close-line"></i></button>
+        <div class="sidebar-brand">EMERALD.</div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">HOME</a>
+            <a href="about.html" class="sidebar-link">ABOUT</a>
+            <a href="service.html" class="sidebar-link">SERVICE</a>
+            <a href="portfolio.html" class="sidebar-link">PORTFOLIO</a>
+            <a href="contact.html" class="sidebar-link">CONTACT</a>
+        </nav>
+        <div class="sidebar-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+        </div>
+    </aside>
+
+    <!-- ===================== PORTFOLIO HERO (RIPPLE EFFECT) ===================== -->
+    <section class="portfolio-hero" id="rippleHero">
+        <!-- Vertical Social Bar (Left Side) -->
+        <div class="vertical-social-bar">
+            <span>Follow Us &mdash;</span>
+            <a href="#">Instagram</a>
+            <span class="sep">|</span>
+            <a href="#">LinkedIn</a>
+        </div>
+
+        <div class="portfolio-hero-content">
+            <div class="hero-brand-mark">
+                <!-- Using a specific orange circle matched from the snapshot -->
+                <div class="hero-dot"></div>
+            </div>
+            <h1 class="portfolio-hero-title">
+                <span class="highlight-c">C</span>reative<br />
+                Portfolio
+            </h1>
+            <a href="portfolio-details.html" class="hero-scroll-link">
+                Your Next Big Move Starts Here! <i class="ri-arrow-right-line"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO GRID SECTION ===================== -->
+    <section class="portfolio-grid-section" id="portfolio-grid">
+        <div class="portfolio-container">
+            <!-- Grid Header & Filters -->
+            <div class="portfolio-header">
+                <div class="portfolio-title-group">
+                    <p class="section-eyebrow m-0 text-left">Our Latest Creations</p>
+                    <h2 class="section-title text-left m-0">Explore Our Portfolio</h2>
+                </div>
+
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="crafting">Crafting Brands</button>
+                    <button class="filter-btn" data-filter="designing">Designing Experiences</button>
+                    <button class="filter-btn" data-filter="building">Building Tech</button>
+                </div>
+            </div>
+
+            <!-- CSS Masonry-Style Grid -->
+            <!-- Note: we use fallback images for the portfolio if exact matches aren't present -->
+            <div class="portfolio-grid">
+
+                <!-- Card 1 (Tall, left) -->
+                <div class="portfolio-item card-tall" data-category="crafting">
+                    <img src="assets/images/portfolio_1.png" alt="Portfolio 1"
+                        onerror="this.src='https://images.unsplash.com/photo-1549465220-1a8b9238cd48?q=80&w=800&auto=format&fit=crop'">
+                </div>
+
+                <!-- Card 2 (Standard, center top) -->
+                <div class="portfolio-item card-standard" data-category="designing">
+                    <img src="assets/images/portfolio_2.png" alt="Portfolio 2"
+                        onerror="this.src='https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop'">
+                </div>
+
+                <!-- Card 3 (Square-ish, right top) -->
+                <div class="portfolio-item card-square" data-category="building">
+                    <img src="assets/images/portfolio_3.png" alt="Portfolio 3"
+                        onerror="this.src='https://images.unsplash.com/photo-1542491320-eb418f773347?q=80&w=800&auto=format&fit=crop'">
+                </div>
+
+                <!-- Card 4 (Wide, spans 2 columns, middle left) -->
+                <div class="portfolio-item card-wide" data-category="crafting">
+                    <img src="assets/images/portfolio_4.png" alt="Portfolio 4"
+                        onerror="this.src='https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?q=80&w=1200&auto=format&fit=crop'">
+                </div>
+
+                <!-- Card 5 (Standard, middle right) -->
+                <div class="portfolio-item card-standard" data-category="building">
+                    <img src="https://images.unsplash.com/photo-1579548122080-c35fd6820ecb?q=80&w=800&auto=format&fit=crop"
+                        alt="Portfolio 5">
+                </div>
+
+                <!-- Card 6 (Standard, bottom left) -->
+                <div class="portfolio-item card-standard" data-category="designing">
+                    <img src="https://images.unsplash.com/photo-1522336572468-97b06e8ef143?q=80&w=800&auto=format&fit=crop"
+                        alt="Portfolio 6">
+                </div>
+
+                <!-- Card 7 (Wide, spans 2 columns, bottom right) -->
+                <div class="portfolio-item card-wide" data-category="crafting">
+                    <img src="https://images.unsplash.com/photo-1600857544200-b2f666a9a2ac?q=80&w=1200&auto=format&fit=crop"
+                        alt="Portfolio 7">
+                </div>
+
+            </div>
+
+            <!-- Load More -->
+            <div class="portfolio-load-more text-center mt-5">
+                <a href="#" class="load-more-link">Load More <i class="ri-arrow-right-line"></i></a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO CTA SECTION ===================== -->
+    <section class="portfolio-cta-section">
+        <!-- Decorative SVG waves and triangles -->
+        <svg class="cta-bg-wave" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="rgba(255,255,255,0.02)"
+                d="M0,160L48,176C96,192,192,224,288,218.7C384,213,480,171,576,170.7C672,171,768,213,864,240C960,267,1056,277,1152,266.7C1248,256,1344,224,1392,208L1440,192L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+            </path>
+        </svg>
+        <svg class="cta-bg-wave wave-2" viewBox="0 0 1440 320" preserveAspectRatio="none">
+            <path fill="none" stroke="rgba(223,188,94,0.1)" stroke-width="1.5"
+                d="M0,192L48,176C96,160,192,128,288,144C384,160,480,224,576,245.3C672,267,768,245,864,213.3C960,181,1056,139,1152,144C1248,149,1344,203,1392,229.3L1440,256">
+            </path>
+        </svg>
+
+        <div class="floating-triangles">
+            <div class="f-tri tri-1"></div>
+            <div class="f-tri tri-2"></div>
+            <div class="f-tri tri-3"></div>
+            <div class="f-tri tri-4"></div>
+        </div>
+
+        <div class="cta-content">
+            <a href="mailto:hello@emerald.studio" class="cta-email">hello@emerald.studio</a>
+        </div>
+    </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class=footer>
+    <div class=footer-inner>
+      <div class=footer-brand>
+        <div class=footer-logo>EMERALD.</div>
+        <p class=footer-tagline>Creativity In Our Blood Line</p>
+      </div>
+
+      <div class=footer-links>
+        <h4>Navigate</h4>
+        <a href=index.html>Home</a>
+        <a href=about.html>About</a>
+        <a href=service.html>Services</a>
+        <a href=portfolio.html>Portfolio</a>
+        <a href=contact.html>Contact</a>
+      </div>
+
+      <div class=footer-services>
+        <h4>Services</h4>
+        <a href=service.html>Designing Experiences</a>
+        <a href=service.html>Crafting Brands</a>
+        <a href=service.html>Creating Content</a>
+        <a href=service.html>Building Tech</a>
+      </div>
+
+      <div class=footer-social>
+        <h4>Follow Us</h4>
+        <div class=footer-social-icons>
+          <a href=# aria-label=Instagram><i class=ri-instagram-line></i></a>
+          <a href=# aria-label=LinkedIn><i class=ri-linkedin-line></i></a>
+          <a href=# aria-label=Twitter/X><i class=ri-twitter-x-line></i></a>
+          <a href=# aria-label=YouTube><i class=ri-youtube-line></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class=footer-bottom>
+      <p>&copy; 2026 Emerald Studio. All rights reserved.</p>
+      <p>Crafted with <span class=heart>&hearts;</span> &amp; Creativity</p>
+    </div>
+  </footer>
+
+    <!-- Scripts: jQuery needed for the Ripples plugin -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- jQuery Ripples via CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/jquery.ripples@0.6.3/jquery.ripples.min.js"></script>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/portfolio.js"></script>
+</body>
+
+</html>

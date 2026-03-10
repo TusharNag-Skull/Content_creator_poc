@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Contact Emerald Studio – Got an idea? Let's make it happen. Reach out to our team in Noida, India." />
+    <title>Contact | Emerald Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Remixicons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <!-- Re-use the footer styling established in service.css -->
+    <link rel="stylesheet" href="assets/css/service.css" />
+    <link rel="stylesheet" href="assets/css/contact.css" />
+</head>
+
+<body class="contact-page">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-main">EMERALD.</span>
+            <span class="logo-tag" id="logoTag">STUDIO</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item" data-section="home">HOME</a>
+            <a href="about.html" class="nav-item" data-section="about">ABOUT</a>
+            <a href="service.html" class="nav-item" data-section="services">SERVICE</a>
+            <a href="portfolio.html" class="nav-item" data-section="portfolio">PORTFOLIO</a>
+            <a href="contact.html" class="nav-item active" data-section="contact">CONTACT</a>
+        </nav>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+            <i class="ri-menu-line"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar Menu Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar-menu" id="sidebarMenu">
+        <button class="sidebar-close" id="sidebarClose"><i class="ri-close-line"></i></button>
+        <div class="sidebar-brand">EMERALD.</div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">HOME</a>
+            <a href="about.html" class="sidebar-link">ABOUT</a>
+            <a href="service.html" class="sidebar-link">SERVICE</a>
+            <a href="portfolio.html" class="sidebar-link">PORTFOLIO</a>
+            <a href="contact.html" class="sidebar-link">CONTACT</a>
+        </nav>
+        <div class="sidebar-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+        </div>
+    </aside>
+
+    <!-- ===================== CONTACT HERO ===================== -->
+    <section class="contact-hero">
+        <div class="contact-hero-content">
+            <h1 class="contact-hero-title">Let's Build the Future Together!</h1>
+            <div class="contact-breadcrumb">
+                <a href="index.html" class="breadcrumb-link">HOME</a>
+                <span class="breadcrumb-sep">|</span>
+                <span class="breadcrumb-current">CONTACT</span>
+            </div>
+            <!-- Indicator orb -->
+            <div class="contact-hero-indicator">
+                <div class="indicator-ring">
+                    <div class="indicator-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT FORM SECTION ===================== -->
+    <section class="contact-form-section">
+        <div class="contact-form-inner">
+
+            <!-- Left Info Side -->
+            <div class="contact-info-side">
+                <p class="section-eyebrow text-left m-0">Your Next Big Move Starts Here!</p>
+                <h2 class="contact-info-title">Got an Idea?<br />Let's Make It Happen</h2>
+
+                <div class="contact-details-list">
+                    <div class="contact-detail-item">
+                        <i class="ri-phone-fill contact-detail-icon"></i>
+                        <a href="tel:08069509347" class="contact-detail-link">080-69509347</a>
+                    </div>
+                    <div class="contact-detail-item">
+                        <i class="ri-mail-fill contact-detail-icon"></i>
+                        <a href="mailto:hello@emerald.studio" class="contact-detail-link">hello@emerald.studio</a>
+                    </div>
+                    <div class="contact-detail-item align-start">
+                        <i class="ri-map-pin-fill contact-detail-icon mt-1"></i>
+                        <p class="contact-detail-address">Emerald Studio C89C, Sec-8<br />Noida - 201301</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Form Side -->
+            <div class="contact-form-side">
+                <form id="emeraldContactForm" class="emerald-form">
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullName">Full Name*</label>
+                            <input type="text" id="fullName" name="fullName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email*</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group input-with-icon">
+                            <!-- Golden dot decoration on company name as per snapshot -->
+                            <div class="input-decor-dot"></div>
+                            <label for="companyName">Company Name*</label>
+                            <input type="text" id="companyName" name="companyName" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="mobile">Mobile*</label>
+                            <input type="tel" id="mobile" name="mobile" required>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="projectBrief">Project Brief*</label>
+                        <textarea id="projectBrief" name="projectBrief" rows="6" required></textarea>
+                    </div>
+
+                    <button type="submit" class="form-submit-btn">
+                        Send Message <i class="ri-arrow-right-line"></i>
+                    </button>
+
+                </form>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ===================== MAP SECTION ===================== -->
+    <section class="contact-map-section">
+        <!-- Embedded Google map grayscale iframe focusing on Noida location -->
+        <!-- Note: We use a filter: grayscale(1) invert(0.9) hue-rotate(180deg) to simulate the dark map in the snapshot -->
+        <div class="map-container">
+            <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14013.916124578136!2d77.3159981!3d28.5854093!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce45cd27e24a5%3A0xeebd12efb72b83eb!2sSector%208%2C%20Noida%2C%20Uttar%20Pradesh%20201301!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class=footer>
+    <div class=footer-inner>
+      <div class=footer-brand>
+        <div class=footer-logo>EMERALD.</div>
+        <p class=footer-tagline>Creativity In Our Blood Line</p>
+      </div>
+
+      <div class=footer-links>
+        <h4>Navigate</h4>
+        <a href=index.html>Home</a>
+        <a href=about.html>About</a>
+        <a href=service.html>Services</a>
+        <a href=portfolio.html>Portfolio</a>
+        <a href=contact.html>Contact</a>
+      </div>
+
+      <div class=footer-services>
+        <h4>Services</h4>
+        <a href=service.html>Designing Experiences</a>
+        <a href=service.html>Crafting Brands</a>
+        <a href=service.html>Creating Content</a>
+        <a href=service.html>Building Tech</a>
+      </div>
+
+      <div class=footer-social>
+        <h4>Follow Us</h4>
+        <div class=footer-social-icons>
+          <a href=# aria-label=Instagram><i class=ri-instagram-line></i></a>
+          <a href=# aria-label=LinkedIn><i class=ri-linkedin-line></i></a>
+          <a href=# aria-label=Twitter/X><i class=ri-twitter-x-line></i></a>
+          <a href=# aria-label=YouTube><i class=ri-youtube-line></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class=footer-bottom>
+      <p>&copy; 2026 Emerald Studio. All rights reserved.</p>
+      <p>Crafted with <span class=heart>&hearts;</span> &amp; Creativity</p>
+    </div>
+  </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/contact.js"></script>
+</body>
+
+</html>

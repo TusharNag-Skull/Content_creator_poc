@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Services Emerald Studio – Solutions tailored for you. Crafting brands, building tech, and designing experiences." />
+    <title>Services | Emerald Studio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Syne:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Remixicons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css" rel="stylesheet" />
+
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="stylesheet" href="assets/css/service.css" />
+</head>
+
+<body class="service-page">
+
+    <!-- Custom Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ===================== NAVBAR ===================== -->
+    <header class="navbar scrolled" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-main">EMERALD.</span>
+            <span class="logo-tag" id="logoTag">STUDIO</span>
+        </div>
+
+        <nav class="nav-links">
+            <a href="index.html" class="nav-item" data-section="home">HOME</a>
+            <a href="about.html" class="nav-item" data-section="about">ABOUT</a>
+            <a href="service.html" class="nav-item active" data-section="services">SERVICE</a>
+            <a href="portfolio.html" class="nav-item" data-section="portfolio">PORTFOLIO</a>
+            <a href="contact.html" class="nav-item" data-section="contact">CONTACT</a>
+        </nav>
+
+        <button class="hamburger-btn" id="hamburgerBtn" aria-label="Menu">
+            <i class="ri-menu-line"></i>
+        </button>
+    </header>
+
+    <!-- Sidebar Menu Overlay -->
+    <div class="sidebar-overlay" id="sidebarOverlay"></div>
+    <aside class="sidebar-menu" id="sidebarMenu">
+        <button class="sidebar-close" id="sidebarClose"><i class="ri-close-line"></i></button>
+        <div class="sidebar-brand">EMERALD.</div>
+        <nav class="sidebar-nav">
+            <a href="index.html" class="sidebar-link">HOME</a>
+            <a href="about.html" class="sidebar-link">ABOUT</a>
+            <a href="service.html" class="sidebar-link">SERVICE</a>
+            <a href="portfolio.html" class="sidebar-link">PORTFOLIO</a>
+            <a href="contact.html" class="sidebar-link">CONTACT</a>
+        </nav>
+        <div class="sidebar-socials">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="ri-linkedin-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+        </div>
+    </aside>
+
+    <!-- ===================== SERVICE HERO ===================== -->
+    <section class="service-hero">
+        <!-- Optional Background element if needed, we will do it via CSS -->
+        <div class="service-hero-content">
+            <h1 class="service-hero-title">Services</h1>
+            <div class="service-breadcrumb">
+                <a href="index.html" class="breadcrumb-link">HOME</a>
+                <span class="breadcrumb-sep">|</span>
+                <span class="breadcrumb-current">SERVICES</span>
+            </div>
+            <!-- Indicator orb based on Snapshot 1 -->
+            <div class="service-hero-indicator">
+                <div class="indicator-ring">
+                    <div class="indicator-dot"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== MAGIC WE DELIVER ===================== -->
+    <section class="service-magic-section">
+        <!-- Floating big background circles as in snapshot 2 -->
+        <div class="bg-circle bg-circle-1"></div>
+        <div class="bg-circle bg-circle-2"></div>
+        <div class="bg-circle bg-circle-3"></div>
+
+        <div class="service-magic-inner">
+            <div class="service-magic-left">
+                <p class="section-eyebrow text-left m-0">The Magic We Deliver</p>
+                <h2 class="service-magic-title">Solutions Tailored for You</h2>
+            </div>
+
+            <div class="service-magic-right">
+                <div class="staggered-grid">
+                    <!-- Card 1 -->
+                    <div class="sg-card card-crafting">
+                        <img src="assets/images/service_brand.png" alt="Crafting Brands" />
+                        <div class="sg-overlay">
+                            <h3 class="sg-title">Crafting<br />Brands</h3>
+                            <div class="sg-dot"></div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="sg-card card-building">
+                        <img src="assets/images/service_tech.png" alt="Building Tech" />
+                        <div class="sg-overlay">
+                            <h3 class="sg-title">Building<br />Tech</h3>
+                            <div class="sg-dot"></div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="sg-card card-content">
+                        <img src="assets/images/service_content.png" alt="Creating Content" />
+                        <div class="sg-overlay">
+                            <h3 class="sg-title">Creating<br />Content</h3>
+                            <div class="sg-dot"></div>
+                        </div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="sg-card card-designing">
+                        <img src="assets/images/service_design.png" alt="Designing Experiences" />
+                        <div class="sg-overlay">
+                            <h3 class="sg-title">Designing<br />Experiences</h3>
+                            <div class="sg-dot"></div>
+                        </div>
+                    </div>
+                    <!-- Card 5 -->
+                    <div class="sg-card card-seo">
+                        <img src="assets/images/portfolio_1.png" alt="SEO & Lead Acceleration" />
+                        <div class="sg-overlay">
+                            <h3 class="sg-title">SEO & Lead<br />Acceleration</h3>
+                            <div class="sg-dot"></div>
+                        </div>
+                    </div>
+                    <!-- Card 6 -->
+                    <div class="sg-card card-connect">
+                        <img src="assets/images/portfolio_2.png" alt="Creators Connect" />
+                        <div class="sg-overlay">
+                            <h3 class="sg-title">Creators<br />Connect</h3>
+                            <div class="sg-dot"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PORTFOLIO SHOWCASE CAROUSEL ===================== -->
+    <section class="service-carousel-section">
+        <div class="carousel-container" id="serviceCarousel">
+            <div class="carousel-track" id="serviceCarouselTrack">
+                <div class="carousel-item">
+                    <img src="assets/images/portfolio_1.png" alt="Portfolio 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/portfolio_2.png" alt="Portfolio 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="assets/images/portfolio_3.png" alt="Portfolio 3">
+                </div>
+                <!-- Cloning for infinite scroll illusion if needed or simply overflow-x styling -->
+                <div class="carousel-item">
+                    <img src="assets/images/portfolio_4.png" alt="Portfolio 4">
+                </div>
+            </div>
+
+            <!-- Controls based on snapshot 3 -->
+            <button class="carousel-btn btn-left" id="sCarouselLeft"><i class="ri-arrow-left-line"></i></button>
+            <button class="carousel-btn btn-right" id="sCarouselRight"><i class="ri-arrow-right-line"></i></button>
+        </div>
+    </section>
+
+    <!-- ===================== TESTIMONIAL ===================== -->
+    <section class="service-testimonial-section">
+        <div class="testimonial-dot-grid"></div>
+
+        <div class="service-testimonial-inner">
+            <div class="testimonial-icon"><i class="ri-double-quotes-l"></i></div>
+
+            <div class="testimonial-content-wrapper">
+                <div class="testimonial-author-diamond">
+                    <img src="assets/images/team_man.png" alt="Gazi Rouhallah" />
+                    <!-- Behind elements if needed -->
+                    <div class="diamond-shadow"></div>
+                </div>
+
+                <div class="testimonial-text-block">
+                    <p class="service-t-text">Branding is at the heart of any successful business, and Just Charge
+                        delivered beyond expectations for Ghazi Kashmeer. Their expertise is truly commendable!</p>
+                    <div class="service-t-stars">★★★★★</div>
+                    <div class="service-t-author">Gazi Rouhallah</div>
+                    <div class="service-t-company">— GHAZI KASHMEER</div>
+
+                    <div class="service-t-nav">
+                        <button class="nav-arrow"><i class="ri-arrow-left-line"></i></button>
+                        <button class="nav-arrow"><i class="ri-arrow-right-line"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CTA BANNER ===================== -->
+    <section class="service-cta-section">
+        <div class="service-cta-card">
+            <!-- Floating elements -->
+            <div class="cta-triangle cta-triangle-1"></div>
+            <div class="cta-triangle cta-triangle-2"></div>
+
+            <!-- Background waves -->
+            <svg class="cta-wave-svg" viewBox="0 0 1000 300" preserveAspectRatio="none">
+                <path d="M0,150 Q250,50 500,150 T1000,150" stroke="rgba(255,255,255,0.05)" stroke-width="2"
+                    fill="none" />
+                <path d="M0,200 Q250,100 500,200 T1000,200" stroke="rgba(255,255,255,0.03)" stroke-width="1"
+                    fill="none" />
+            </svg>
+
+            <h2 class="service-cta-title">Let's Build The<br />Next Big Thing Together!</h2>
+            <a href="contact.html" class="service-cta-link">
+                Your Next Big Move Starts Here! <i class="ri-arrow-right-line"></i>
+            </a>
+
+            <!-- Yellow ring from snapshot 4 -->
+            <div class="cta-yellow-ring">
+                <div class="yellow-dot"></div>
+            </div>
+        </div>
+    </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class=footer>
+    <div class=footer-inner>
+      <div class=footer-brand>
+        <div class=footer-logo>EMERALD.</div>
+        <p class=footer-tagline>Creativity In Our Blood Line</p>
+      </div>
+
+      <div class=footer-links>
+        <h4>Navigate</h4>
+        <a href=index.html>Home</a>
+        <a href=about.html>About</a>
+        <a href=service.html>Services</a>
+        <a href=portfolio.html>Portfolio</a>
+        <a href=contact.html>Contact</a>
+      </div>
+
+      <div class=footer-services>
+        <h4>Services</h4>
+        <a href=service.html>Designing Experiences</a>
+        <a href=service.html>Crafting Brands</a>
+        <a href=service.html>Creating Content</a>
+        <a href=service.html>Building Tech</a>
+      </div>
+
+      <div class=footer-social>
+        <h4>Follow Us</h4>
+        <div class=footer-social-icons>
+          <a href=# aria-label=Instagram><i class=ri-instagram-line></i></a>
+          <a href=# aria-label=LinkedIn><i class=ri-linkedin-line></i></a>
+          <a href=# aria-label=Twitter/X><i class=ri-twitter-x-line></i></a>
+          <a href=# aria-label=YouTube><i class=ri-youtube-line></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class=footer-bottom>
+      <p>&copy; 2026 Emerald Studio. All rights reserved.</p>
+      <p>Crafted with <span class=heart>&hearts;</span> &amp; Creativity</p>
+    </div>
+  </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script src="assets/js/service.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,291 @@
+/* ==========================================================================
+   PORTFOLIO DETAILS PAGE EXPERIENCES
+   ========================================================================== */
+
+.portfolio-details-page {
+    background-color: #121315;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* --------------------------------------------------------------------------
+   DETAILS HERO SECTION
+   -------------------------------------------------------------------------- */
+.details-hero {
+    position: relative;
+    width: 100%;
+    min-height: 55vh;
+    /* Shorter than main heroes */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle at 100% 100%, #1a1a1a 0%, #0f1011 80%);
+    overflow: hidden;
+    padding-top: 100px;
+}
+
+.details-hero::before {
+    content: '';
+    position: absolute;
+    top: 30%;
+    right: -20%;
+    width: 60%;
+    height: 200%;
+    background: rgba(255, 255, 255, 0.015);
+    border-radius: 50%;
+    transform: translateY(-50%) rotate(-15deg);
+}
+
+.details-hero-content {
+    text-align: center;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.details-hero-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin: 0;
+}
+
+.details-breadcrumb {
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    color: rgba(255, 255, 255, 0.6);
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    text-transform: uppercase;
+}
+
+.details-breadcrumb a {
+    color: rgba(255, 255, 255, 0.6);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.details-breadcrumb a:hover {
+    color: #dfbc5e;
+    /* Gold hover */
+}
+
+/* Reusing the indicator style from contact */
+.details-hero-indicator {
+    position: absolute;
+    bottom: 20%;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #c8a84b;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.details-hero-indicator .indicator-dot {
+    width: 6px;
+    height: 6px;
+    background-color: #c8a84b;
+    border-radius: 50%;
+}
+
+/* --------------------------------------------------------------------------
+   PROJECT DETAILS SECTION
+   -------------------------------------------------------------------------- */
+.project-details-section {
+    padding: 0 5%;
+    background-color: #121315;
+}
+
+.project-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Featured Image */
+.project-featured-image-wrapper {
+    position: relative;
+    width: 100%;
+    margin-bottom: 5rem;
+    transform: translateY(-50px);
+    /* Overlap the hero section slightly */
+    z-index: 5;
+}
+
+.featured-image-indicator-dot {
+    position: absolute;
+    left: -40px;
+    top: 50%;
+    width: 24px;
+    height: 24px;
+    border: 1px solid #c8a84b;
+    border-radius: 50%;
+}
+
+.featured-image-indicator-dot::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 6px;
+    height: 6px;
+    background: #c8a84b;
+    border-radius: 50%;
+}
+
+.project-featured-img {
+    width: 100%;
+    max-height: 700px;
+    /* Keep it constrained vertically */
+    object-fit: cover;
+    border-radius: 16px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+/* Layout Grid for Info */
+.project-info-layout {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 4rem;
+    margin-bottom: 6rem;
+}
+
+/* Description Side */
+.project-category-label {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.6);
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+}
+
+.project-main-title {
+    font-family: 'Syne', sans-serif;
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    margin-bottom: 2rem;
+    line-height: 1.1;
+}
+
+.project-text-content {
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 1rem;
+    line-height: 1.8;
+}
+
+.project-text-content p {
+    margin-bottom: 1.5rem;
+}
+
+/* Metadata Info Side */
+.project-metadata-side {
+    padding-top: 3rem;
+    /* Align vaguely with the text */
+}
+
+.metadata-heading {
+    font-family: 'Syne', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+.metadata-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+}
+
+.metadata-item {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.metadata-item.full-width-meta {
+    grid-column: 1 / -1;
+    /* Span across if needed, according to snapshot client is on new line */
+}
+
+.meta-label {
+    color: #dfbc5e;
+    /* Golden label */
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.meta-value {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 0.95rem;
+    font-weight: 400;
+}
+
+/* Pagination Links */
+.project-pagination {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 3rem 0 0 0;
+    /* Add bottom padding to separate from next section */
+}
+
+.pagination-link {
+    color: #ffffff;
+    font-size: 0.95rem;
+    font-weight: 600;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: color 0.3s;
+}
+
+.pagination-link:hover {
+    color: #dfbc5e;
+}
+
+.pagination-sep {
+    color: rgba(255, 255, 255, 0.3);
+}
+
+/* --------------------------------------------------------------------------
+   RESPONSIVE DESIGN
+   -------------------------------------------------------------------------- */
+@media(max-width: 1024px) {
+    .project-info-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .project-metadata-side {
+        padding-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin-top: 1rem;
+    }
+}
+
+@media(max-width: 768px) {
+    .featured-image-indicator-dot {
+        display: none;
+        /* Hide decorative floating orb on small screens */
+    }
+
+    .project-featured-image-wrapper {
+        margin-bottom: 3rem;
+        transform: translateY(-30px);
+    }
+
+    .metadata-grid {
+        grid-template-columns: 1fr;
+        /* Stack meta linearly */
+    }
+}
